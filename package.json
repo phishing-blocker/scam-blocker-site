@@ -11,5 +11,8 @@
   "dependencies": {
     "astro": "^5.13.0"
   },
-  "packageManager": "pnpm@11.28.8"
+  "packageManager": "pnpm@11.28.8",
+  "devDependencies": {
+    "wrangler": "^3.114.17"
+  }
 }
