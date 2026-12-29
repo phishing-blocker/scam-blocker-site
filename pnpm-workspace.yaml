@@ -1,0 +1,4 @@
+# ビルドスクリプトの許可（pnpm 11 は未決定のものがあると install が失敗する）
+allowBuilds:
+  esbuild: true
+  sharp: true
